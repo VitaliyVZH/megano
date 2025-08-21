@@ -1,0 +1,115 @@
+# Общие исключения для IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# PyCharm специфика
+/.idea/
+/.idea_modules/
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/dictionaries/
+/.idea/vcs.xml
+/.idea/jsLibraryMappings.xml
+/.idea/dataSources.ids
+/.idea/dataSources.xml
+/.idea/sqlDataSources.xml
+/.idea/dynamic.xml
+/.idea/uiDesigner.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/inspectionProfiles/
+/.idea/.name
+/.idea/caches/
+/.idea/libraries/
+/.idea/runConfigurations/
+/.idea/scopes/
+/.idea/shelf/
+/.idea/.gitignore
+
+# macOS системные файлы
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Файлы окружения
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*
+.venv/
+venv/
+ENV/
+
+# Python специфика
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+*.mo
+*.pot
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Логи и базы данных
+*.log
+*.sql
+*.sqlite
+
+# Тестовые данные
+test_data/
+tmp/
+temp/
+
+# Бинарные файлы
+*.exe
+*.dll
+*.bin
+*.dat
+
+# Документация
+docs/_build/
+
+google540ef54ad30f3da6.html
