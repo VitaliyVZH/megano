@@ -1,6 +1,7 @@
 asgiref==3.9.0
 diploma-frontend @ file:///Users/vitalij_zhilyaev/PycharmProjects/megano/diploma-frontend/dist/diploma-frontend-0.6.tar.gz#sha256=7f77929e44c7e650f6e3e132aff141a48fad05b69b531a8b4aaa2a843e21dc4e
 Django==5.2.4
+django-cleanup==9.0.0
 djangorestframework==3.16.0
 pillow==11.3.0
 setuptools==80.9.0

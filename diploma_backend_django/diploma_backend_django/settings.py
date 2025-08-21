@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'frontend',
     'rest_framework',
     'user_profile',
-    'django_cleanup.apps.CleanupConfig',  # должно быть последним
+    'django_cleanup.apps.CleanupConfig',  # Удаляет изображения должно быть последним
 ]
 
 MIDDLEWARE = [
